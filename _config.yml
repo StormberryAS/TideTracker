@@ -31,9 +31,14 @@
 # (Primer). Without it Pages published the theme's own stylesheet as /assets/css/style.css, a file
 # no page of this site links. A test build with the same image as GitHub Pages shows that this file
 # is the only one that goes; every other file keeps its bytes. No exclude line was removed.
+#
+# 15 December 2026: the third-party notices moved out of LICENSE into NOTICE, so that GitHub can
+# detect the MIT licence. NOTICE is a repository document like LICENSE, so it is excluded too, as
+# in SunApp.
 theme: null
 exclude:
   - LICENSE
+  - NOTICE
   - README.md
   - DISCLAIMER.md
   - description.txt
